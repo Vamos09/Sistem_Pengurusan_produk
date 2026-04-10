@@ -1,0 +1,133 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BODY BACKGROUND GRADIENT */
+body {
+  background: linear-gradient(135deg, #a5b4fc, #fbcfe8, #6ee7b7);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* HEADER */
+header h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* CARD (GLASS + BUBBLE) */
+.card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+.card h2 {
+  margin-bottom: 15px;
+}
+
+/* FORM */
+.form-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* INPUT BUBBLE */
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  background: white;
+  box-shadow: inset 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* BUTTON PRIMARY (GRADIENT) */
+.btn-primary {
+  margin-top: 10px;
+  padding: 12px 20px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(45deg, #3b82f6, #9333ea);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* TABLE HEADER */
+th {
+  padding: 12px;
+  background: linear-gradient(45deg, #6366f1, #ec4899);
+  color: white;
+  border-radius: 10px;
+}
+
+/* TABLE DATA */
+td {
+  padding: 12px;
+  text-align: center;
+}
+
+/* ROW STYLE (BUBBLE LOOK) */
+tbody tr {
+  background: rgba(255,255,255,0.7);
+  border-radius: 15px;
+  margin: 10px 0;
+  display: table-row;
+}
+
+/* DELETE BUTTON */
+.btn-delete {
+  background: linear-gradient(45deg, #f43f5e, #f97316);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-delete:hover {
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .form-group {
+    flex-direction: column;
+  }
+
+  th, td {
+    font-size: 12px;
+  }
+}
